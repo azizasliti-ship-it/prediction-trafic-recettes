@@ -1,0 +1,17 @@
+modele,Prediction,Reference,n
+LPM,Low,Low,82
+LPM,High,Low,27
+LPM,Low,High,37
+LPM,High,High,124
+Logit,Low,Low,82
+Logit,High,Low,27
+Logit,Low,High,37
+Logit,High,High,124
+Random Forest,Low,Low,67
+Random Forest,High,Low,42
+Random Forest,Low,High,40
+Random Forest,High,High,121
+Arbre,Low,Low,82
+Arbre,High,Low,27
+Arbre,Low,High,36
+Arbre,High,High,125
